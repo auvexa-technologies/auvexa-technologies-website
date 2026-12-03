@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/* Theme variants: use `dark:` / `light:` in class names when a theme needs its own look. */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
+/* Tokens point at CSS variables, so every utility (bg-bg, text-ink, border-line...) follows the theme. */
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-slot: var(--c-slot);
+  --color-brand: var(--c-brand);
+  --color-brand-light: var(--c-brand-light);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-tint: var(--c-tint);
+  --color-on-brand: var(--c-on-brand);
+  --shadow-card: var(--c-shadow);
+  --shadow-glow: var(--c-glow);
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root,
+[data-theme="dark"] {
+  --c-bg: #09090f;
+  --c-surface: #11111b;
+  --c-slot: #1a1a28;
+  --c-brand: #9565ff;
+  --c-brand-light: #b69aff;
+  --c-ink: #f5f3ff;
+  --c-muted: #a09caf;
+  --c-line: rgb(255 255 255 / 0.1);
+  --c-tint: rgb(255 255 255 / 0.05);
+  --c-on-brand: #09090f;
+  --c-shadow: 0 0 0 0 transparent;
+  --c-glow: 0 0 40px -12px rgb(149 101 255 / 0.55);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --c-bg: #f6f5fb;
+  --c-surface: #ffffff;
+  --c-slot: #ebeaf3;
+  --c-brand: #7c4dff;
+  --c-brand-light: #6a3fe0;
+  --c-ink: #14122b;
+  --c-muted: #5b5873;
+  --c-line: rgb(30 20 80 / 0.1);
+  --c-tint: rgb(124 77 255 / 0.07);
+  --c-on-brand: #ffffff;
+  --c-shadow: 0 1px 2px rgb(20 10 60 / 0.05), 0 12px 32px -14px rgb(60 30 140 / 0.22);
+  --c-glow: 0 10px 40px -14px rgb(124 77 255 / 0.5);
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  letter-spacing: -0.005em;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+::selection {
+  background-color: rgb(149 101 255 / 0.4);
+}
+
+/* Smooth colour change while the theme is toggled (class is added briefly by ThemeContext). */
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, fill 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+/* Technology marquee: two identical halves, so -50% loops seamlessly. */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee 45s linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+  .marquee-track { animation: none !important; }
+  .marquee { overflow-x: auto; }
+}
