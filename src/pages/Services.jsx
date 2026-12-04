@@ -1,6 +1,6 @@
-import ServiceCard from '../components/ServiceCard'
-import { PageHeader, Section } from '../components/ui'
-import { services } from '../data/site'
+import ServiceCard from "../components/ServiceCard";
+import { PageHeader, Section } from "../components/ui";
+import { services } from "../data/site";
 
 export default function Services() {
   return (
@@ -9,14 +9,27 @@ export default function Services() {
         badge="Our Services"
         title="Our"
         accent="Services"
-        text="Four focused services, each built with a modern stack and shaped around your business goals."
+        text="Five focused services, each built with modern technology and shaped around your business goals."
       />
+
       <Section className="pt-6 lg:pt-8">
-        {/* Two columns on desktop (2 rows x 2 cards), one column on mobile */}
-        <div className="grid gap-6 lg:grid-cols-2 lg:gap-8">
-          {services.map((s) => <ServiceCard key={s.title} service={s} />)}
+        <div className="grid grid-cols-1 gap-x-2 gap-y-5 sm:grid-cols-2 lg:grid-cols-6 lg:gap-x-2 lg:gap-y-5">
+          {services.map((s, index) => (
+            <div
+              key={s.title}
+              className={`w-full sm:col-span-1 lg:col-span-2 ${
+                index === 3
+                  ? "lg:col-start-2"
+                  : index === 4
+                    ? "lg:col-start-4"
+                    : ""
+              }`}
+            >
+              <ServiceCard service={s} />
+            </div>
+          ))}
         </div>
       </Section>
     </section>
-  )
+  );
 }

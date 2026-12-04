@@ -13,11 +13,11 @@ export default function Solutions() {
       />
 
       <Section className="pt-6 lg:pt-8">
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-6 lg:gap-8">
+        <div className="grid grid-cols-1 gap-x-3 gap-y-5 md:grid-cols-2 lg:grid-cols-6 lg:gap-x-3 lg:gap-y-5">
           {solutions.map((s, index) => {
             let position = "lg:col-span-2";
 
-            // Center the two bottom cards
+            // Center the two bottom cards on desktop
             if (index === 3) {
               position += " lg:col-start-2";
             }

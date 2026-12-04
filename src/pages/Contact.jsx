@@ -144,7 +144,7 @@ export default function Contact() {
             <label className="mt-5 block text-sm font-medium">
               Project details
               <textarea
-                className={`${field} min-h-44 resize-y`}
+                className={`${field} min-h-44 resize-y resize-none`}
                 name="details"
                 value={form.details}
                 onChange={update}
@@ -203,9 +203,9 @@ export default function Contact() {
               <ul className="mt-4 space-y-2.5 text-base text-muted">
                 {[
                   "What you want to build",
-                  "Who will use it",
-                  "Any deadline or budget range",
-                  "Links to examples you like",
+                  "Who will use your application or website",
+                  "Your expected timeline or budget range",
+                  "Links to reference websites or examples you like",
                 ].map((t) => (
                   <li key={t} className="flex gap-2.5">
                     <span

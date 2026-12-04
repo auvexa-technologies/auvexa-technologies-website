@@ -1,19 +1,45 @@
-import { Compass, Gauge, MessagesSquare, Sprout } from 'lucide-react'
-import ScrollReveal from '../components/ScrollReveal'
-import { ButtonLink, Container, CTASection, IconBadge, Section, SectionHeading } from '../components/ui'
+import { Compass, Gauge, MessagesSquare, Sprout } from "lucide-react";
+import ScrollReveal from "../components/ScrollReveal";
+import {
+  ButtonLink,
+  Container,
+  CTASection,
+  IconBadge,
+  Section,
+  SectionHeading,
+} from "../components/ui";
 
 const reasons = [
-  { icon: Compass, title: 'Business-first thinking', text: 'We start from what your business needs, then choose the technology to match.' },
-  { icon: Gauge, title: 'Modern, reliable stack', text: 'React, Node.js, Spring Boot and proven databases keep products fast and maintainable.' },
-  { icon: MessagesSquare, title: 'Clear communication', text: 'You see progress as we build and have a direct line to the people doing the work.' },
-  { icon: Sprout, title: 'Built to grow', text: 'Clean structure and documented setup make it simple to add features later.' },
-]
+  {
+    icon: Compass,
+    title: "Business-first thinking",
+    text: "We understand your business goals first and choose the right technology to deliver practical solutions.",
+  },
+  {
+    icon: Gauge,
+    title: "Modern, reliable technology",
+    text: "We use modern frameworks, reliable tools and scalable architectures to build maintainable digital products.",
+  },
+  {
+    icon: MessagesSquare,
+    title: "Clear communication",
+    text: "Stay informed at every stage with transparent updates and direct communication with our development team.",
+  },
+  {
+    icon: Sprout,
+    title: "Built for growth",
+    text: "We build flexible, scalable solutions that can evolve as your business grows.",
+  },
+];
 
 /* The editor stays dark in both themes, like a real code editor. */
 function CodeWindow() {
   return (
     <div className="relative">
-      <div aria-hidden="true" className="absolute -inset-6 rounded-[2rem] bg-brand/20 blur-3xl" />
+      <div
+        aria-hidden="true"
+        className="absolute -inset-6 rounded-[2rem] bg-brand/20 blur-3xl"
+      />
       <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#11111b] shadow-[0_0_60px_-20px_rgba(149,101,255,0.6)]">
         <div className="flex items-center gap-2 border-b border-white/10 px-4 py-3">
           <span className="size-2.5 rounded-full bg-white/15" />
@@ -21,8 +47,11 @@ function CodeWindow() {
           <span className="size-2.5 rounded-full bg-white/15" />
           <span className="ml-3 text-xs text-[#a09caf]">Storefront.jsx</span>
         </div>
-        <pre className="overflow-x-auto p-5 font-mono text-[13px] leading-7 text-[#a09caf] lg:text-sm" aria-hidden="true">
-{`export default function Storefront() {
+        <pre
+          className="overflow-x-auto p-5 font-mono text-[13px] leading-7 text-[#a09caf] lg:text-sm"
+          aria-hidden="true"
+        >
+          {`export default function Storefront() {
   const products = useProducts()
 
   return (
@@ -35,13 +64,18 @@ function CodeWindow() {
 }`}
         </pre>
         <div className="grid grid-cols-3 gap-px border-t border-white/10 bg-white/10 text-center text-xs">
-          {['Frontend', 'Backend', 'Database'].map((l) => (
-            <div key={l} className="bg-[#11111b] py-3 font-medium text-[#b69aff]">{l}</div>
+          {["Frontend", "Backend", "Database"].map((l) => (
+            <div
+              key={l}
+              className="bg-[#11111b] py-3 font-medium text-[#b69aff]"
+            >
+              {l}
+            </div>
           ))}
         </div>
       </div>
     </div>
-  )
+  );
 }
 
 export default function Home() {
@@ -54,14 +88,19 @@ export default function Home() {
               Building Digital Experiences That Move Businesses Forward.
             </h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted lg:text-xl">
-              We design and develop modern digital solutions that help businesses innovate, scale and succeed in a connected world.
+              We design and develop modern digital solutions that help
+              businesses innovate, scale and succeed in a connected world.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
               <ButtonLink to="/portfolio">Explore Our Work</ButtonLink>
-              <ButtonLink to="/contact" variant="secondary">Let's Talk</ButtonLink>
+              <ButtonLink to="/contact" variant="secondary">
+                Let's Talk
+              </ButtonLink>
             </div>
           </ScrollReveal>
-          <ScrollReveal><CodeWindow /></ScrollReveal>
+          <ScrollReveal>
+            <CodeWindow />
+          </ScrollReveal>
         </Container>
       </section>
 
@@ -73,7 +112,9 @@ export default function Home() {
               <IconBadge icon={r.icon} />
               <div>
                 <h3 className="font-display text-xl font-bold">{r.title}</h3>
-                <p className="mt-2 text-base leading-relaxed text-muted">{r.text}</p>
+                <p className="mt-2 text-base leading-relaxed text-muted">
+                  {r.text}
+                </p>
               </div>
             </ScrollReveal>
           ))}
@@ -82,5 +123,5 @@ export default function Home() {
 
       <CTASection />
     </div>
-  )
+  );
 }

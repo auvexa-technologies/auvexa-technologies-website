@@ -33,11 +33,12 @@ export const sectionIds = navLinks.map((l) => idFromPath(l.to));
  *   src/assets/images/services/website-development.webp
  * No code changes needed. See src/assets/images/README.md for the full list and sizes.
  */
+
+
 export const services = [
   {
     icon: Globe,
     title: "Website Development",
-    // PLACE IMAGE: src/assets/images/services/website-development.webp (desktop and mobile website design, 1320x600)
     image: "services/website-development",
     imageAlt: "Desktop and mobile website design",
     overview:
@@ -53,12 +54,11 @@ export const services = [
       "Information that is easy to find and understand",
       "A foundation you can extend as the business grows",
     ],
-    tech: ["React", "Tailwind CSS", "JavaScript", "Vite"],
+    tech: ["React", "MERN Stack", "Java", "Spring Boot"],
   },
   {
     icon: ShoppingCart,
     title: "E-commerce Development",
-    // PLACE IMAGE: src/assets/images/services/ecommerce-development.webp (online shopping storefront, 1320x600)
     image: "services/ecommerce-development",
     imageAlt: "Online shopping storefront",
     overview:
@@ -74,33 +74,11 @@ export const services = [
       "A smoother path from product page to payment",
       "A catalogue you can manage yourself",
     ],
-    tech: ["React", "Node.js", "Express.js", "MongoDB"],
-  },
-  {
-    icon: Code2,
-    title: "Custom Software Development",
-    // PLACE IMAGE: src/assets/images/services/custom-software.webp (laptop with software/code interface, 1320x600)
-    image: "services/custom-software",
-    imageAlt: "Laptop showing a software and code interface",
-    overview:
-      "Software shaped around how your business actually works, replacing manual steps and scattered spreadsheets.",
-    features: [
-      "Requirements mapped to your real workflow",
-      "Role-based access for different users",
-      "Reports and data views",
-      "APIs to connect with other tools",
-    ],
-    benefits: [
-      "Less repetitive manual work",
-      "Software that fits your process, not the other way round",
-      "A maintainable codebase you own",
-    ],
-    tech: ["Java", "Spring Boot", "MySQL", "Node.js"],
+    tech: ["React", "Node.js", "MongoDB", "Java", "Spring Boot", "MySQL"],
   },
   {
     icon: LayoutDashboard,
     title: "Web Application Development",
-    // PLACE IMAGE: src/assets/images/services/web-application.webp (business application dashboard, 1320x600)
     image: "services/web-application",
     imageAlt: "Business web application dashboard",
     overview:
@@ -116,9 +94,66 @@ export const services = [
       "One system instead of several disconnected ones",
       "Room to add features as needs change",
     ],
-    tech: ["React", "Node.js", "Express.js", "MongoDB", "MySQL"],
+    tech: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Java",
+      "Spring Boot",
+      "MySQL",
+    ],
+  },
+  {
+    icon: Code2,
+    title: "API & Payment Integration",
+    image: "services/api-payment-integration",
+    imageAlt: "API integration and online payment interface",
+    overview:
+      "Connect your website and applications with external services, APIs and secure online payment gateways.",
+    features: [
+      "REST API development and integration",
+      "Razorpay payment gateway integration",
+      "Third-party service connections",
+      "Payment verification and transaction handling",
+    ],
+    benefits: [
+      "Connect different systems seamlessly",
+      "Make online transactions easier for customers",
+      "Reduce manual work through automation",
+    ],
+    tech: [
+      "Node.js",
+      "Express.js",
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "Razorpay",
+    ],
+  },
+  {
+    icon: Layers,
+    title: "Website Maintenance",
+    image: "services/website-maintenance",
+    imageAlt: "Website maintenance and performance monitoring",
+    overview:
+      "Keep your website secure, updated and running smoothly with ongoing technical support and improvements.",
+    features: [
+      "Bug fixes and technical support",
+      "Content and website updates",
+      "Performance monitoring and improvements",
+      "Backup and security maintenance",
+    ],
+    benefits: [
+      "Keep your website running reliably",
+      "Improve website performance and user experience",
+      "Get support when technical issues arise",
+    ],
+    tech: ["React", "Node.js", "MongoDB", "Java", "Spring Boot", "MySQL"],
   },
 ];
+
+
 
 export const solutions = [
   {
@@ -188,10 +223,10 @@ export const solutions = [
   },
 ];
 
+
 export const projects = [
   {
     title: "NovaCart",
-    // PLACE IMAGE: src/assets/images/portfolio/novacart.webp (real screenshot, 1280x720)
     image: "portfolio/novacart",
     type: "E-commerce website",
     status: "Live demo",
@@ -204,11 +239,10 @@ export const projects = [
       "Razorpay payment integration",
       "Cloudinary image uploads",
     ],
-    tech: ["Razorpay", "Cloudinary"],
+    tech: ["React", "Node.js", "Express", "MongoDB", "Razorpay", "Cloudinary"],
   },
   {
     title: "MediBook",
-    // PLACE IMAGE: src/assets/images/portfolio/medibook.webp (real screenshot, 1280x720)
     image: "portfolio/medibook",
     type: "Doctor appointment booking system",
     status: "Project build",
@@ -219,28 +253,27 @@ export const projects = [
       "Doctor dashboard",
       "Appointment management",
     ],
-    tech: ["React", "Node.js", "Express", "MongoDB"],
+    tech: ["React", "Node.js", "Express", "MongoDB", "Cloudinary", "REST APIs"],
     note: "No live URL available yet.",
   },
   {
-    title: "LifePilot AI",
-    // PLACE IMAGE: src/assets/images/portfolio/lifepilot-ai.webp (concept visual or screenshot, 1280x720)
-    image: "portfolio/lifepilot-ai",
-    type: "Personal AI assistant",
-    status: "Concept",
+    title: "EventBook",
+    image: "portfolio/eventbook",
+    type: "Event booking system",
+    status: "Live demo",
+    url: "https://event-booking-tawny.vercel.app/",
     description:
-      "A concept for a personal assistant that brings planning, tracking and note summarising into one place.",
+      "An event booking platform designed to help users explore events and manage their event bookings through a digital platform.",
     features: [
-      "Daily planner",
-      "Goal tracker",
-      "Study planner",
-      "Expense tracker",
-      "AI notes summarizer",
+      "Event browsing and discovery",
+      "Event booking management",
+      "User-friendly booking experience",
+      "Java-based backend architecture",
     ],
-    tech: [],
-    note: "Concept stage. Not deployed.",
+    tech: ["Java", "Spring Boot", "MySQL", "React", "Payment Integration"],
   },
 ];
+
 
 export const techCategories = [
   {
@@ -254,32 +287,34 @@ export const techCategories = [
 
 export const allTech = techCategories.flatMap((c) => c.items);
 
+
 export const processSteps = [
   {
     title: "Discovery & Planning",
-    text: "We learn about your business, your users and your goals, then agree on scope, features and priorities before anything is built.",
+    text: "We understand your business, target users and goals. Together, we define the project scope, required features, priorities and timeline before development begins.",
   },
   {
     title: "UI/UX Design",
-    text: "We shape the structure, layout and look of each screen so the product is clear to use on every device.",
+    text: "We create clear, user-friendly designs and plan the layout and experience of each screen, ensuring the product works smoothly across devices.",
   },
   {
     title: "Development",
-    text: "We build the frontend, backend and database in focused steps, sharing progress so you can give feedback early.",
+    text: "We build the frontend, backend and database using suitable technologies, sharing regular progress updates and gathering your feedback along the way.",
   },
   {
     title: "Testing & Quality Assurance",
-    text: "We test features, forms, payments and layouts across devices and browsers, and fix issues before launch.",
+    text: "We test functionality, forms, payments, responsiveness and performance across different devices and browsers, fixing issues before launch.",
   },
   {
-    title: "Deployment",
-    text: "We prepare the production build, configure hosting and launch the product with the setup documented.",
+    title: "Deployment & Launch",
+    text: "We prepare the production build, configure hosting and domain settings, deploy the application and provide the necessary project handover.",
   },
   {
     title: "Support & Maintenance",
-    text: "After launch we help with fixes, updates and improvements so the product keeps working as your needs change.",
+    text: "After launch, we provide agreed support, bug fixes, updates and improvements to help keep your application reliable as your business grows.",
   },
 ];
+
 
 /*
  * FOUNDERS: add real details here when approved. A null link shows a disabled icon.
@@ -288,8 +323,8 @@ export const processSteps = [
 const bio = "Focused on building scalable and user-centric digital solutions.";
 export const founders = [
   {
-    name: "Baskar",
-    badge: "Developer",
+    name: "Baskar G",
+    badge: "Co-Founder & Developer",
     role: "MERN Stack",
     photo: "team/founder-1",
     bio: "Building intuitive web experiences with a focus on clean design, performance, and seamless user interactions.",
@@ -298,8 +333,8 @@ export const founders = [
     email: `mailto:${EMAIL}`,
   },
   {
-    name: "Hari",
-    badge: "Developer",
+    name: "Hari BaBu L",
+    badge: "Co-Founder & Developer",
     role: "MERN Stack",
     photo: "team/founder-2",
     bio: "Turning ideas into scalable web applications through modern frontend and backend technologies.",
@@ -309,8 +344,8 @@ export const founders = [
     email: `mailto:${EMAIL}`,
   },
   {
-    name: "Aravind",
-    badge: "Developer",
+    name: "Aravind M",
+    badge: "Co-Founder & Developer",
     role: "Java & Spring Boot",
     photo: "team/founder-3",
     bio: "Developing reliable backend systems and robust applications using Java and Spring Boot.",
@@ -320,13 +355,14 @@ export const founders = [
     email: `mailto:${EMAIL}`,
   },
   {
-    name: "Avinash",
-    badge: "Developer",
+    name: "Avinash M",
+    badge: "Co-Founder & Developer",
     role: "Java & Spring Boot",
     photo: "team/founder-4",
     bio: "Engineering efficient software solutions with a focus on database design, API development, and system reliability",
-    linkedin: null,
-    github: null,
+    linkedin:
+      "https://www.linkedin.com/in/avinash-m-67445b278?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    github: "https://share.google/jrug1vGwAOv16r7Lk",
     email: `mailto:${EMAIL}`,
   },
 ];
