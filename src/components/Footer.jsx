@@ -46,18 +46,6 @@ export default function Footer() {
         <div>
           <h2 className="font-display text-base font-semibold">Contact</h2>
 
-          <a
-            href={`mailto:${EMAIL}`}
-            className="mt-4 inline-flex items-center gap-2 break-all text-[0.9375rem] text-muted transition-colors hover:text-ink"
-          >
-            <Mail
-              size={16}
-              aria-hidden="true"
-              className="shrink-0 text-brand-light"
-            />
-            {EMAIL}
-          </a>
-
           <div className="mt-3 space-y-2.5">
             <a
               href="tel:+916369916856"
@@ -83,6 +71,18 @@ export default function Footer() {
               +91 88384 81133
             </a>
           </div>
+
+          <a
+            href={`mailto:${EMAIL}`}
+            className="mt-4 inline-flex items-center gap-2 break-all text-[0.9375rem] text-muted transition-colors hover:text-ink"
+          >
+            <Mail
+              size={16}
+              aria-hidden="true"
+              className="shrink-0 text-brand-light"
+            />
+            {EMAIL}
+          </a>
 
           <h2 className="mt-6 font-display text-base font-semibold">
             Connect With Us

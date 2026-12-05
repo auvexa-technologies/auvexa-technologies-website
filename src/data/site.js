@@ -21,7 +21,6 @@ export const navLinks = [
   { to: "/portfolio", label: "Portfolio" },
   { to: "/technologies", label: "Technologies" },
   { to: "/process", label: "Our Process" },
-  { to: "/team", label: "Our Team" },
   { to: "/contact", label: "Contact" },
 ];
 
@@ -312,57 +311,5 @@ export const processSteps = [
   {
     title: "Support & Maintenance",
     text: "After launch, we provide agreed support, bug fixes, updates and improvements to help keep your application reliable as your business grows.",
-  },
-];
-
-
-/*
- * FOUNDERS: add real details here when approved. A null link shows a disabled icon.
- * PLACE IMAGE: src/assets/images/team/founder-N.webp (square, 800x800). founder-1 is already added.
- */
-const bio = "Focused on building scalable and user-centric digital solutions.";
-export const founders = [
-  {
-    name: "Baskar G",
-    badge: "Co-Founder & Developer",
-    role: "MERN Stack",
-    photo: "team/founder-1",
-    bio: "Building intuitive web experiences with a focus on clean design, performance, and seamless user interactions.",
-    linkedin: "https://www.linkedin.com/in/baskar-g-dev",
-    github: "https://github.com/baskargdev",
-    email: `mailto:${EMAIL}`,
-  },
-  {
-    name: "Hari BaBu L",
-    badge: "Co-Founder & Developer",
-    role: "MERN Stack",
-    photo: "team/founder-2",
-    bio: "Turning ideas into scalable web applications through modern frontend and backend technologies.",
-    linkedin:
-      "https://www.linkedin.com/in/haribabuyadav?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-    github: "https://github.com/haribabu1133",
-    email: `mailto:${EMAIL}`,
-  },
-  {
-    name: "Aravind M",
-    badge: "Co-Founder & Developer",
-    role: "Java & Spring Boot",
-    photo: "team/founder-3",
-    bio: "Developing reliable backend systems and robust applications using Java and Spring Boot.",
-    linkedin:
-      "https://www.linkedin.com/in/aravind-reddy-linkdenin?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-    github: "https://github.com/AravindReddy999",
-    email: `mailto:${EMAIL}`,
-  },
-  {
-    name: "Avinash M",
-    badge: "Co-Founder & Developer",
-    role: "Java & Spring Boot",
-    photo: "team/founder-4",
-    bio: "Engineering efficient software solutions with a focus on database design, API development, and system reliability",
-    linkedin:
-      "https://www.linkedin.com/in/avinash-m-67445b278?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-    github: "https://share.google/jrug1vGwAOv16r7Lk",
-    email: `mailto:${EMAIL}`,
   },
 ];
