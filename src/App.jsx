@@ -17,7 +17,7 @@ export default function App() {
       <BackgroundDesign />
       <div className="flex min-h-screen flex-col">
         <Navbar />
-        <main className="flex-1 pt-[88px] lg:pt-20">
+        <main className="flex-1">
           <Home />
           <About />
           <Services />
