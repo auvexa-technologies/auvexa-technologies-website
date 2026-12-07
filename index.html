@@ -1,22 +1,65 @@
+
 <!doctype html>
 <html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Auvexa Technologies is a software development agency building websites, e-commerce platforms, web applications and custom software." />
-    <title>Auvexa Technologies | Software Development Agency</title>
-    <!-- Apply the saved theme before first paint to avoid a flash of the wrong theme -->
+
+    <!-- Primary SEO -->
+    <title>Auvexa Technologies | Web & Software Development Company</title>
+
+    <meta
+      name="description"
+      content="Auvexa Technologies builds modern websites, e-commerce platforms, custom software, web applications and ERP solutions to help businesses grow."
+    />
+
+    <meta name="robots" content="index, follow" />
+
+    <link rel="canonical" href="https://auvexatech.in/" />
+
+    <!-- Open Graph: Social Media Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Auvexa Technologies | Digital Solutions" />
+    <meta
+      property="og:description"
+      content="Building modern, scalable and impactful digital solutions. Explore website development, e-commerce, custom software and ERP services."
+    />
+    <meta property="og:url" content="https://auvexatech.in/" />
+    <meta property="og:site_name" content="Auvexa Technologies" />
+
+    <!-- Twitter Sharing -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Auvexa Technologies | Digital Solutions" />
+    <meta
+      name="twitter:description"
+      content="Modern websites, e-commerce platforms, custom software and ERP solutions for growing businesses."
+    />
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#090014" />
+
+    <!-- Apply saved theme before first paint -->
     <script>
       try {
         var t = localStorage.getItem('auvexa-theme');
-        document.documentElement.dataset.theme = t === 'light' ? 'light' : 'dark';
+        document.documentElement.dataset.theme =
+          t === 'light' ? 'light' : 'dark';
       } catch (e) {}
     </script>
+
+    <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="/favicon.ico.jpeg" />
+
+    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
